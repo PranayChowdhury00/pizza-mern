@@ -1,2 +1,4 @@
 node_modules
 dist
+.env
+JWT_SECRET=dc15dbaa0c0744a299e0f428b06d1266b3bdfa9ece140aa832c2eb747198007f5c112ed3869c94e6bf81927b52634e87
